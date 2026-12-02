@@ -136,6 +136,23 @@ body {
     text-shadow:
       -0.03em 0 var(--color-shadow-pink),
       0.03em 0 var(--color-shadow-blue);
+    animation: hero-in 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+
+    @supports (animation-timeline: view()) {
+      animation:
+        hero-in 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) both,
+        hero-split linear forwards;
+      animation-timeline: auto, view();
+      animation-range: normal, exit 0% exit 100%;
+    }
+  }
+
+  & .hero__roles {
+    animation-delay: 0.2s, 0s;
+  }
+
+  & .hero__role {
+    display: block;
   }
 }
 
@@ -279,7 +296,7 @@ body {
     align-items: center;
 
     &:hover .project-card__image {
-      transform: scale(1.05);
+      transform: rotate(-2deg) scale(1.05);
     }
 
     &:focus-visible {
@@ -359,6 +376,27 @@ body {
   & .cta__arrow {
     width: 1em;
     height: 1em;
+  }
+}
+
+@keyframes hero-in {
+  from {
+    translate: 0 100%;
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    translate: 0 0;
+    clip-path: inset(-50% -50% -50% -50%);
+  }
+}
+
+@keyframes hero-split {
+  to {
+    opacity: 0;
+    transform: scale(1.4);
+    text-shadow:
+      -0.25em 0 var(--color-shadow-pink),
+      0.25em 0 var(--color-shadow-blue);
   }
 }
 
