@@ -35,8 +35,8 @@ title: Home
 
         <p class="project-card__desc">{{ project.description }}</p>
 
-        {% if project.image %}
-          <div class="project-card__media">
+        <div class="project-card__media project-card__media--{{ project.color or 'cream' }}">
+          {% if project.image %}
             {% if project.url %}<a href="{{ project.url }}" class="project-card__media-link">{% endif %}
               <picture>
                 <source srcset="{{ project.image }}.webp" type="image/webp">
@@ -49,8 +49,8 @@ title: Home
                      decoding="async">
               </picture>
             {% if project.url %}</a>{% endif %}
-          </div>
-        {% endif %}
+          {% endif %}
+        </div>
       </li>
     {% endfor %}
   </ol>
