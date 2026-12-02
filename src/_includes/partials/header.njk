@@ -8,7 +8,14 @@
       {% endfor %}
     </ul>
   </nav>
+
   <p class="header__label">Portfolio
     <time datetime="{{ site.year }}">{{ site.year }}</time>
+    <svg class="header__dots" viewBox="0 0 {{ site.nav | length * 13 }} 10" width="{{ site.nav | length * 13 }}" height="10">
+      {% for item in site.nav %}
+        <circle class="header__dot{% if page.url == item.url %} header__dot--active{% endif %}"
+                cx="{{ loop.index0 * 13 + 5 }}" cy="5" r="4"/>
+      {% endfor %}
+    </svg>
   </p>
 </header>
