@@ -1,0 +1,14 @@
+<header class="site-header">
+  <nav>
+    <ul class="nav">
+      {% for item in site.nav %}
+        <li>
+          <a href="{{ item.url }}" class="pill{% if page.url == item.url %} is-active{% endif %}">{{ item.label }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <p class="site-label">Portfolio
+    <time datetime="{{ site.year }}">{{ site.year }}</time>
+  </p>
+</header>

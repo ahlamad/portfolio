@@ -1,0 +1,57 @@
+---
+layout: base.njk
+title: Home
+---
+
+<section class="hero">
+  <h1 class="hero__title">{{ site.name }}</h1>
+  <p class="hero__roles">Front-end developer · UX &amp; UI designer</p>
+</section>
+
+<section class="projects">
+  <header class="projects__header">
+    <h2 class="projects__title">Projects I worked on</h2>
+    <p class="projects__meta">
+      <time datetime="2024">2024</time>
+      –
+      <time datetime="2026">2026</time>
+    </p>
+  </header>
+
+  <ol class="projects__list">
+    {% for project in projects %}
+      <li class="project-card">
+        <h3 class="project-card__title">
+          {% if project.url %}
+            <a href="{{ project.url }}" class="project-card__link">{{ project.title }}</a>
+          {% else %}
+            {{ project.title }}
+          {% endif %}
+        </h3>
+
+        <p class="project-card__meta">
+          {{ project.type }}{% if project.year %} · <time datetime="{{ project.year }}">{{ project.year }}</time>{% endif %}
+        </p>
+
+        <p class="project-card__desc">{{ project.description }}</p>
+
+        {% if project.image %}
+          <div class="project-card__media">
+            {% if project.url %}<a href="{{ project.url }}" class="project-card__media-link">{% endif %}
+              <picture>
+                <source srcset="{{ project.image }}.webp" type="image/webp">
+                <img class="project-card__image"
+                     src="{{ project.image }}.png"
+                     alt="{{ project.imageAlt or project.title }}"
+                     width="{{ project.imageWidth }}"
+                     height="{{ project.imageHeight }}"
+                     loading="lazy"
+                     decoding="async">
+              </picture>
+            {% if project.url %}</a>{% endif %}
+          </div>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+</section>

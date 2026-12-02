@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Prologg.org",
+    "image": "/assets/images/prologg",
+    "imageAlt": "Prologg logo",
+    "imageWidth": 200,
+    "imageHeight": 200,
+    "year": 2026,
+    "description": "A content web app that gives lawyers and employees quick, clear access to information about Prologg.",
+    "color": "lightblue",
+    "url": "https://prologglaw.netlify.app/"
+  },
+  {
+    "title": "Decathlon",
+    "image": "/assets/images/decathlon",
+    "imageAlt": "Decathlon logo",
+    "imageWidth": 200,
+    "imageHeight": 200,
+    "year": 2026,
+    "description": "A product detail page with an image carousel. Adding a product to the cart sends a POST request that stores it in a Directus database.",
+    "color": "blue",
+    "url": "https://proof-of-concept-tvvr.onrender.com/"
+  },
+  {
+    "title": "Milledoni",
+    "image": "/assets/images/milledoni",
+    "imageAlt": "Milledoni logo",
+    "imageWidth": 200,
+    "imageHeight": 200,
+    "year": 2025,
+    "description": "Made the product overview page fully responsive with the chatbot and built an interactive button that saves products with a POST request.",
+    "color": "yellow",
+    "url": "https://pleasurable-ui-ax57.onrender.com/"
+  },
+  {
+    "title": "Campspace",
+    "image": "/assets/images/campspace",
+    "imageAlt": "Campspace logo",
+    "imageWidth": 200,
+    "imageHeight": 200,
+    "year": 2025,
+    "description": "A notification settings page where users can turn notifications on and off to suit their preferences, designed in Campspace's brand style.",
+    "color": "green",
+    "url": "https://ahlamad.github.io/the-startup-responsive-interactive-website/"
+  },
+  {
+    "title": "SnappThis",
+    "image": "/assets/images/snappthis",
+    "imageAlt": "SnappThis app",
+    "imageWidth": 200,
+    "imageHeight": 200,
+    "year": 2025,
+    "description": "Designed and built an Appearance settings page with CSS Grid, so users can switch between light and dark mode in the app.",
+    "color": "white",
+    "url": "https://ahlamad.github.io/fix-the-flow-interactive-website/"
+  }
+]
